@@ -4,5 +4,7 @@ labels: ["enhancement"]
 body:
   - type: textarea
     id: idea
-    attributes: { label: What would you like Breath to do? }
-    validations: { required: true }
+    attributes:
+      label: "What would you like Breath to do?"
+    validations:
+      required: true
