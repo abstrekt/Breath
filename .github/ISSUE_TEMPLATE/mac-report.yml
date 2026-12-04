@@ -1,0 +1,23 @@
+name: Mac report
+description: Tell us how Breath works (or doesn't) on your Mac
+labels: ["mac-report"]
+body:
+  - type: input
+    id: model
+    attributes: { label: Mac model and chip, placeholder: "MacBook Air 13-inch, M2 (or Intel Core i5)" }
+    validations: { required: true }
+  - type: input
+    id: macos
+    attributes: { label: macOS version, placeholder: "macOS 14.6" }
+    validations: { required: true }
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options: ["Works fine", "Won't open", "No reminder notifications", "Circle or menu bar icon looks wrong", "Start at login doesn't stick", "Other"]
+    validations: { required: true }
+  - type: textarea
+    id: details
+    attributes:
+      label: Details and log
+      description: "Output of: log show --last 10m --predicate 'subsystem == \"io.github.abstrekt.breath\"' --info"

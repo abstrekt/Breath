@@ -1,0 +1,14 @@
+# Build output
+.build/
+build/
+dist/
+
+# macOS
+.DS_Store
+
+# Local working notes (not published)
+HANDOVER.md
+LAUNCH.md
+docs/plan.md
+docs/handover.md
+docs/decisions.md
