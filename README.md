@@ -32,7 +32,7 @@ you breathe in, holds, and shrinks while you breathe out. Follow it for a minute
 ## Which Macs
 
 Any Mac with **macOS 14 (Sonoma) or later**, Apple silicon or Intel (one universal app).
-Tested on a 14" MacBook Pro (M1 Pro) with macOS 27. The Intel build compiles but hasn't been run on
+Tested on a 16" MacBook Pro (M1 Pro, 2021) with macOS 27. The Intel build compiles but hasn't been run on
 an Intel Mac yet; reports welcome.
 
 ## Install
